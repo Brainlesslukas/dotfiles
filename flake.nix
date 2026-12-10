@@ -17,6 +17,7 @@
     ctrlpad-daemon = {
       url = "github:ctrlpad/daemon";
     };
+    vice.url = "github:eklonofficial/Vice";
     handy = {
       url = "github:cjpais/Handy";
     };
