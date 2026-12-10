@@ -5,6 +5,7 @@
       self.nixosModules.modulesDesktop
       self.nixosModules.modulesShell
       self.nixosModules.modulesSecurity
+      self.nixosModules.modulesSystem
     ];
   };
 }

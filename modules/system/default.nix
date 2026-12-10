@@ -1,5 +1,5 @@
 {self, ...}: {
-  flake.nixosModules.core = {
+  flake.nixosModules.modulesSystem = {
     imports = [
       self.nixosModules.coreProgramsUtils
       self.nixosModules.coreProgramsMonitoring

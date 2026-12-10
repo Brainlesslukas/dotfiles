@@ -64,7 +64,6 @@
         imports = [
           (inputs.import-tree ./hosts)
           (inputs.import-tree ./modules)
-          (inputs.import-tree ./core)
           (inputs.import-tree ./assets)
           (inputs.import-tree ./users)
         ];

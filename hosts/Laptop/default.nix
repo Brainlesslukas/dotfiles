@@ -6,7 +6,6 @@
   flake.nixosConfigurations.Laptop = inputs.nixpkgs.lib.nixosSystem {
     modules = [
       self.nixosModules.LaptopHardwareConfig
-      self.nixosModules.core
       self.nixosModules.modules
       self.nixosModules.hostsCommon
       self.nixosModules.usersLukas
