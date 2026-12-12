@@ -1,5 +1,5 @@
-{self, ...}: {
-  flake.nixosModules.usersLukas = {
+{
+  flake.modules.nixos.default = {
     pkgs,
     config,
     ...

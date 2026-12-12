@@ -12,11 +12,11 @@
     inherit (config.userOptions) userName;
     inherit (lib) mkEnableOption mkIf;
   in {
-    options.programs.emulators = {
-      enable = mkEnableOption "Enables emulator modules";
+    options.mods.apps.emulators = {
+      enable = lib.mkEnableOption "Emulators profile";
     };
 
-    config = mkIf config.programs.emulators.enable {
+    config = mkIf config.mods.apps.emulators.enable {
       virtualisation.docker.enable = true;
       environment.systemPackages = [
         pkgs.virtualbox

@@ -14,11 +14,11 @@
   in {
     imports = [inputs.home-manager.nixosModules.home-manager];
 
-    options.programs.development = {
-      enable = mkEnableOption "Enables development modules";
+    options.mods.apps.development = {
+      enable = lib.mkEnableOption "Emulators profile";
     };
 
-    config = mkIf config.programs.development.enable {
+    config = mkIf config.mods.apps.development.enable {
       nixpkgs.config.allowUnfree = true;
       environment.systemPackages = with pkgs; [
         postman

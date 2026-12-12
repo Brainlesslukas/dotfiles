@@ -14,11 +14,11 @@
   in {
     imports = [inputs.home-manager.nixosModules.home-manager];
 
-    options.programs.terminal = {
-      enable = mkEnableOption "Enables terminal modules";
+    options.mods.apps.terminal = {
+      enable = lib.mkEnableOption "Terminal profile";
     };
 
-    config = mkIf config.programs.terminal.enable {
+    config = mkIf config.mods.apps.terminal.enable {
       home-manager.users.${userName} = {
         programs.ghostty = {
           enable = true;

@@ -18,11 +18,11 @@
       inputs.handy.nixosModules.default
     ];
 
-    options.programs.productivity = {
-      enable = mkEnableOption "Enables productivity modules";
+    options.mods.apps.productivity = {
+      enable = lib.mkEnableOption "Emulators profile";
     };
 
-    config = mkIf config.programs.productivity.enable {
+    config = mkIf config.mods.apps.productivity.enable {
       programs.ctrlpad-desktop.enable = true;
       environment.systemPackages = with pkgs; [
         handy

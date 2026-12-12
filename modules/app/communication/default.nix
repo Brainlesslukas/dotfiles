@@ -17,11 +17,11 @@
       self.nixosModules.modulesAppCommunicationElement
     ];
 
-    options.programs.communication = {
-      enable = mkEnableOption "Enables communication modules";
+    options.mods.apps.communication = {
+      enable = lib.mkEnableOption "Emulators profile";
     };
 
-    config = mkIf config.programs.communication.enable {
+    config = mkIf config.mods.apps.communication.enable {
       nixpkgs.config.allowUnfree = true;
 
       environment.systemPackages = with pkgs; [

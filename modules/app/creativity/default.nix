@@ -11,11 +11,11 @@
   }: let
     inherit (lib) mkEnableOption mkIf;
   in {
-    options.programs.creativity = {
-      enable = mkEnableOption "Enables creativity modules";
+    options.mods.apps.creativity = {
+      enable = lib.mkEnableOption "Creativity profile";
     };
 
-    config = mkIf config.programs.productivity.enable {
+    config = mkIf config.mods.apps.creativity.enable {
       environment.systemPackages = with pkgs; [
         blender
         kicad

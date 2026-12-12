@@ -11,11 +11,11 @@
   }: let
     inherit (lib) mkEnableOption mkIf;
   in {
+    imports = [inputs.vice.nixosModules.default];
+
     options.mods.apps.gaming = {
       enable = lib.mkEnableOption "Gaming profile with gaming tools";
     };
-
-    imports = [inputs.vice.nixosModules.default];
 
     config = mkIf config.mods.apps.gaming.enable {
       nixpkgs.config.allowUnfree = true;

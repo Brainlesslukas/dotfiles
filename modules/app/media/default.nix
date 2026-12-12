@@ -13,11 +13,11 @@
   in {
     imports = [inputs.spicetify-nix.nixosModules.default];
 
-    options.programs.media = {
-      enable = mkEnableOption "Enables media modules";
+    options.mods.apps.media = {
+      enable = lib.mkEnableOption "Media profile";
     };
 
-    config = mkIf config.programs.media.enable {
+    config = mkIf config.mods.apps.media.enable {
       programs.spicetify = let
         spicePkgs = inputs.spicetify-nix.legacyPackages.${pkgs.stdenv.hostPlatform.system};
       in {

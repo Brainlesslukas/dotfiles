@@ -1,0 +1,32 @@
+{
+  flake.modules.nixos.default = {lib, ...}: {
+    mods = {
+      apps = {
+        gaming.enable = lib.mkDefault true;
+        media.enable = lib.mkDefault true;
+        emulators.enable = lib.mkDefault true;
+        development.enable = lib.mkDefault true;
+        creativity.enable = lib.mkDefault true;
+        communication.enable = lib.mkDefault true;
+        ai.enable = lib.mkDefault true;
+        productivity.enable = lib.mkDefault true;
+        terminal.enable = lib.mkDefault true;
+      };
+
+      desktop = {
+        flameshot.enable = lib.mkDefault true;
+        hypr.enable = lib.mkDefault true;
+        ly.enable = lib.mkDefault true;
+        noctalia.enable = lib.mkDefault true;
+        stylix.enable = lib.mkDefault true;
+        vicinae.enable = lib.mkDefault true;
+        xdg.enable = lib.mkDefault true;
+      };
+
+      security = {
+        encryption.enable = lib.mkDefault true;
+        vpn.enable = lib.mkDefault true;
+      };
+    };
+  };
+}
