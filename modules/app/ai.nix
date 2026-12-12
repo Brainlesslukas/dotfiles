@@ -15,6 +15,7 @@
       environment.systemPackages = with pkgs; [
         claude-code
         llama-cpp-vulkan
+        mistral-vibe
       ];
     };
   };
