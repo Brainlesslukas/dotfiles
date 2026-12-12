@@ -6,11 +6,11 @@
   }: let
     inherit (lib) mkEnableOption mkIf;
   in {
-    options.services.Upower = {
-      enable = mkEnableOption "Enables upower service";
+    options.mods.services.upower = {
+      enable = lib.mkEnableOption "upower";
     };
 
-    config = mkIf config.services.Upower.enable {
+    config = lib.mkIf config.mods.services.upower.enable {
       services.upower.enable = true;
     };
   };

@@ -28,6 +28,7 @@
         power-profiles.enable = lib.mkDefault true;
         upower.enable = lib.mkDefault true;
         rgb.enable = lib.mkDefault true;
+        ssh.enable = lib.mkDefault true;
       };
 
       security = {

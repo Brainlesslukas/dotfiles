@@ -6,11 +6,11 @@
   }: let
     inherit (lib) mkEnableOption mkIf;
   in {
-    options.services.powerprofiles = {
-      enable = mkEnableOption "Enables Powerprofile service";
+    options.mods.services.power-profiles = {
+      enable = lib.mkEnableOption "Enable SSH connection";
     };
 
-    config = mkIf config.services.powerprofiles.enable {
+    config = lib.mkIf config.mods.services.power-profiles.enable {
       services.power-profiles-daemon.enable = true;
     };
   };

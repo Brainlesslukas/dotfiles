@@ -36,6 +36,7 @@
         power-profiles.enable = true;
         upower.enable = true;
         rgb.enable = true;
+        ssh.enable = false;
       };
       security = {
         vpn.enable = true;
