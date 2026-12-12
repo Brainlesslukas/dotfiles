@@ -13,6 +13,13 @@
     };
 
     system = {
+      autoUpgrade = {
+        enable = true;
+        flake = "/home/${userName}/dotfiles";
+        flags = ["-L"];
+        dates = "weekly";
+        upgrade = true;
+      };
       stateVersion = "25.11";
       systemBuilderCommands = ''
         ln -sv ${pkgs.path} $out/nixpkgs
@@ -20,17 +27,6 @@
     };
 
     nix = {
-      settings = {
-        trusted-users = [
-          "root"
-          userName
-          "@wheel"
-        ];
-        experimental-features = [
-          "nix-command"
-          "flakes"
-        ];
-      };
       package = pkgs.nixVersions.latest;
       nixPath = ["nixpkgs=/run/current-system/nixpkgs/"];
     };
@@ -46,9 +42,5 @@
       };
       nix-ld.enable = true;
     };
-
-    nixpkgs.config.permittedInsecurePackages = [
-      "electron-39.8.10"
-    ];
   };
 }
