@@ -14,10 +14,6 @@
       if enabledMonitors == []
       then "1920x1080"
       else let m = lib.head enabledMonitors; in "${toString m.width}x${toString m.height}";
-    kmsconFontSize =
-      if enabledMonitors == []
-      then 16
-      else lib.max 12 (builtins.floor ((lib.head enabledMonitors).height / 60));
   in {
     imports = [inputs.bootvine.nixosModules.default];
 
@@ -53,7 +49,7 @@
 
     services.kmscon = {
       useXkbConfig = true;
-      config.font-size = lib.mkForce kmsconFontSize;
+      config.font-size = lib.mkForce 16;
     };
   };
 }
