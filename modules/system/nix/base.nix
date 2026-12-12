@@ -32,10 +32,6 @@
     };
 
     programs = {
-      nh = {
-        enable = true;
-        flake = "/home/${userName}/dotfiles";
-      };
       direnv = {
         enable = true;
         nix-direnv.enable = true;
