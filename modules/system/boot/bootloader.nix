@@ -2,19 +2,26 @@
   flake.modules.nixos.default = {
     pkgs,
     lib,
+    config,
     ...
-  }: {
+  }: let
+    enabledMonitors = lib.filter (m: m.enabled) config.mods.desktop.monitors;
+    resolution =
+      if enabledMonitors == []
+      then "1920x1080"
+      else let m = lib.head enabledMonitors; in "${toString m.width}x${toString m.height}";
+  in {
     boot = {
       tmp.cleanOnBoot = true;
       loader = {
         limine = {
           enable = true;
           secureBoot.enable = true;
-          resolution = "3440x1440";
+          resolution = resolution;
           biosDevice = "nodev";
           maxGenerations = 5;
           style = {
-            interface.resolution = "3440x1440";
+            interface.resolution = resolution;
             wallpaperStyle = "centered";
           };
         };

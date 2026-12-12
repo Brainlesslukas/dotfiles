@@ -55,7 +55,7 @@
               _var = browser;
             };
 
-            monitor = map monitorSpec config.monitors;
+            monitor = map monitorSpec config.mods.desktop.monitors;
 
             on = {
               _args = [

@@ -4,21 +4,24 @@
     lib,
     config,
     ...
-  }: {
+  }: let
+    enabledMonitors = lib.filter (m: m.enabled) config.mods.desktop.monitors;
+    videoParams = map (
+      m: "video=${m.name}:${toString m.width}x${toString m.height}@${toString m.refreshRate}"
+    ) enabledMonitors;
+  in {
     boot = {
       kernelParams = [
         "quiet"
         "splash"
         "loglevel=3"
-        "video=HDMI-A-1:3440x1440@100"
-        "video=eDP-1:1920x1080"
         "intremap=on"
         "boot.shell_on_fail"
         "udev.log_priority=3"
         "rd.systemd.show_status=auto"
         "rd.udev.log_priority=3"
         "vt.global_cursor_default=0"
-      ];
+      ] ++ videoParams;
       consoleLogLevel = 3;
       kernelPackages = pkgs.linuxPackagesFor (
         pkgs.linux_zen.override {
