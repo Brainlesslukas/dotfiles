@@ -10,6 +10,10 @@
       self.nixosModules.hostsCommon
       self.nixosModules.usersLukas
       self.nixosModules.hostsDesktopModules
+
+      {
+        mods.apps.gaming.enable = false;
+      }
     ];
   };
 }

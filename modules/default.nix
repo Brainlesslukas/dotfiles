@@ -1,5 +1,5 @@
 {self, ...}: {
-  flake.nixosModules.modules = {
+  flake.nixosModules.modules = {lib, ...}: {
     imports = [
       self.nixosModules.modulesApp
       self.nixosModules.modulesDesktop
@@ -7,5 +7,11 @@
       self.nixosModules.modulesSecurity
       self.nixosModules.modulesSystem
     ];
+
+    mods = {
+      apps = {
+        gaming.enable = lib.mkDefault true;
+      };
+    };
   };
 }
