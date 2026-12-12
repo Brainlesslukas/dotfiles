@@ -1,5 +1,5 @@
 _: {
-  flake.modules.nixos.default = let
+  flake.modules.nixos.default = {config, ...}: let
     inherit (config.userOptions) userName;
   in {
     nix.settings = {
