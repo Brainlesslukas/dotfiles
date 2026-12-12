@@ -1,5 +1,5 @@
 {
   flake.modules.nixos.default = {
-    boot.plymouth.enable = true;
+    boot.plymouth.enable = false;
   };
 }
