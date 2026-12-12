@@ -1,5 +1,5 @@
-_: {
-  flake.nixosModules.coreProgramsUtilsPipes = {pkgs, ...}: {
+{
+  flake.modules.nixos.default = {pkgs, ...}: {
     environment.systemPackages = [
       pkgs.pipes
     ];

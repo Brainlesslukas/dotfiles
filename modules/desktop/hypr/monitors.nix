@@ -1,5 +1,5 @@
-{self, ...}: {
-  flake.nixosModules.modulesDesktopHyprMonitors = {lib, ...}: let
+{
+  flake.modules.nixos.default = {lib, ...}: let
     inherit (lib) mkOption types;
   in {
     options.monitors = mkOption {

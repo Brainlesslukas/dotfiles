@@ -1,9 +1,5 @@
 {
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.coreProgramsMonitoringWireshark = {
+  flake.modules.nixos.default = {
     pkgs,
     config,
     ...

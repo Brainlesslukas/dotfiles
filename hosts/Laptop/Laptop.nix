@@ -8,8 +8,8 @@
     pkgs,
     ...
   }: {
-    config.userOptions = {
-      hostName = "Desktop";
+    userOptions = {
+      hostName = "Laptop";
       userName = "lukas";
       location = "Stuttgart, DE";
       browser = "zen";

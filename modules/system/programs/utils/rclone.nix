@@ -1,9 +1,5 @@
-{
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.coreProgramsUtilsRclone = {
+{inputs, ...}: {
+  flake.modules.nixos.default = {
     pkgs,
     config,
     ...

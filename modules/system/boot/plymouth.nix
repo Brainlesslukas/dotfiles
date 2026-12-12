@@ -1,5 +1,5 @@
-{self, ...}: {
-  flake.nixosModules.coreBootPlymouth = {
+{
+  flake.modules.nixos.default = {
     boot.plymouth.enable = true;
   };
 }

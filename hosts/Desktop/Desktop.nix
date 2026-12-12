@@ -8,7 +8,7 @@
     pkgs,
     ...
   }: {
-    config.userOptions = {
+    userOptions = {
       hostName = "Desktop";
       userName = "lukas";
       location = "Stuttgart, DE";
@@ -37,6 +37,10 @@
 
     mods = {
       apps = {
+        browsing = {
+          zen.enable = true;
+          firefox.enable = true;
+        };
         gaming.enable = true;
         media.enable = true;
         emulators.enable = true;
@@ -55,6 +59,12 @@
         stylix.enable = true;
         vicinae.enable = true;
         xdg.enable = true;
+      };
+      services = {
+        gnome.enable = true;
+        power-profiles.enable = true;
+        upower.enable = true;
+        rgb.enable = true;
       };
       security = {
         vpn.enable = true;

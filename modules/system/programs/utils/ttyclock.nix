@@ -1,5 +1,5 @@
-_: {
-  flake.nixosModules.coreProgramsUtilsTtyclock = {pkgs, ...}: {
+{
+  flake.modules.nixos.default = {pkgs, ...}: {
     environment.systemPackages = [
       pkgs.tty-clock
     ];

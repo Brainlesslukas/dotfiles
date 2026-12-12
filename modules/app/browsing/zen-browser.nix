@@ -1,15 +1,10 @@
-{
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.modulesAppBrowsingZenbrowser = {
+{inputs, ...}: {
+  flake.modules.nixos.default = {
     pkgs,
     lib,
     config,
     ...
   }: let
-    inherit (lib) mkEnableOption mkIf;
     extension = shortId: guid: {
       name = guid;
       value = {
@@ -27,11 +22,11 @@
       (extension "material-icons-for-github" "{eac6e624-97fa-4f28-9d24-c06c9b8aa713}")
     ];
   in {
-    options.programs.browsing.zen = {
-      enable = mkEnableOption "Zen Browser";
+    options.mods.apps.browsing.zen = {
+      enable = lib.mkEnableOption "Enable Zen Browser";
     };
 
-    config = mkIf config.programs.browsing.zen.enable {
+    config = lib.mkIf config.mods.apps.browsing.zen.enable {
       environment.systemPackages = with pkgs; [
         (
           pkgs.wrapFirefox

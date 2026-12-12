@@ -1,17 +1,15 @@
-{self, ...}: {
-  flake.nixosModules.modulesAppBrowsingTor = {
+{
+  flake.modules.nixos.default = {
     pkgs,
     lib,
     config,
     ...
-  }: let
-    inherit (lib) mkEnableOption mkIf;
-  in {
-    options.programs.browsing.tor = {
-      enable = mkEnableOption "Tor Browser";
+  }: {
+    options.mods.apps.browsing.tor = {
+      enable = lib.mkEnableOption "Enable Tor Browser";
     };
 
-    config = mkIf config.programs.browsing.tor.enable {
+    config = lib.mkIf config.mods.apps.browsing.tor.enable {
       environment.systemPackages = with pkgs; [
         tor-browser
       ];

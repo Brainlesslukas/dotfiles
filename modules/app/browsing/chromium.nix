@@ -1,17 +1,15 @@
-{self, ...}: {
-  flake.nixosModules.modulesAppBrowsingChromium = {
+{
+  flake.modules.nixos.default = {
     pkgs,
     lib,
     config,
     ...
-  }: let
-    inherit (lib) mkEnableOption mkIf;
-  in {
-    options.programs.browsing.chromium = {
-      enable = mkEnableOption "Chromium Browser";
+  }: {
+    options.mods.apps.browsing.chromium = {
+      enable = lib.mkEnableOption "Enable Chromium Browser";
     };
 
-    config = mkIf config.programs.browsing.chromium.enable {
+    config = lib.mkIf config.mods.apps.browsing.chromium.enable {
       environment.systemPackages = with pkgs; [
         chromium
       ];

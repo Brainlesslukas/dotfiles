@@ -1,9 +1,5 @@
-{
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.modulesDesktopHyprHyprland = {
+{inputs, ...}: {
+  flake.modules.nixos.default = {
     pkgs,
     lib,
     config,

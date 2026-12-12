@@ -1,9 +1,5 @@
-{
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.modulesShell = {
+{inputs, ...}: {
+  flake.modules.nixos.default = {
     pkgs,
     config,
     ...
@@ -11,8 +7,6 @@
     inherit (config.userOptions) userName;
   in {
     imports = [
-      self.nixosModules.modulesShellZsh
-      self.nixosModules.modulesShellP10k
       inputs.home-manager.nixosModules.home-manager
     ];
     environment.systemPackages = with pkgs; [

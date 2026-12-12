@@ -1,9 +1,5 @@
 {
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.coreProgramsUtilsNeovim = {
+  flake.modules.nixos.default = {
     config,
     pkgs,
     ...

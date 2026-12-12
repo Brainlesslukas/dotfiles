@@ -1,5 +1,5 @@
-_: {
-  flake.nixosModules.coreProgramsMonitoringBtop = {pkgs, ...}: {
+{
+  flake.modules.nixos.default = {pkgs, ...}: {
     environment.systemPackages = [
       pkgs.btop
     ];

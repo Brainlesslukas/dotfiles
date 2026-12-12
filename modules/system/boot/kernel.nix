@@ -1,5 +1,5 @@
-{self, ...}: {
-  flake.nixosModules.coreBootKernel = {
+{
+  flake.modules.nixos.default = {
     pkgs,
     lib,
     config,

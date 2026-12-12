@@ -1,5 +1,5 @@
-_: {
-  flake.nixosModules.coreProgramsMonitoringResources = {pkgs, ...}: {
+{
+  flake.modules.nixos.default = {pkgs, ...}: {
     environment.systemPackages = [
       pkgs.resources
     ];

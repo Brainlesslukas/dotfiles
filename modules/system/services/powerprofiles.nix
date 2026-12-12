@@ -1,5 +1,5 @@
-{self, ...}: {
-  flake.nixosModules.coreServicesPowerProfiles = {
+{
+  flake.modules.nixos.default = {
     lib,
     config,
     ...

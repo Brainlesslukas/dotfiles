@@ -1,18 +1,10 @@
 {
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.modulesDesktopHypr = {
+  flake.modules.nixos.default = {
     pkgs,
     lib,
     config,
     ...
   }: {
-    imports = [
-      self.nixosModules.modulesDesktopHyprHyprland
-      self.nixosModules.modulesDesktopHyprMonitors
-    ];
     options.mods.desktop.hypr = {
       enable = lib.mkEnableOption "Hyprland WM";
     };

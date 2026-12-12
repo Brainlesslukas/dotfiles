@@ -1,9 +1,5 @@
 {
-  self,
-  pkgs,
-  ...
-}: {
-  flake.nixosModules.coreBootBootloader = {
+  flake.modules.nixos.default = {
     pkgs,
     lib,
     ...

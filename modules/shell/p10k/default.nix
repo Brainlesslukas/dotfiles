@@ -1,5 +1,5 @@
-{self, ...}: {
-  flake.nixosModules.modulesShellP10k = {config, ...}: let
+{
+  flake.modules.nixos.default = {config, ...}: let
     inherit (config.userOptions) userName;
   in {
     home-manager.users.${userName} = {

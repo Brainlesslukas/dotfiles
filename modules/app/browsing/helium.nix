@@ -1,23 +1,17 @@
-{
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.modulesAppBrowsingHelium = {
+{inputs, ...}: {
+  flake.modules.nixos.default = {
     pkgs,
     lib,
     config,
     ...
-  }: let
-    inherit (lib) mkEnableOption mkIf;
-  in {
-    options.programs.browsing.helium = {
-      enable = mkEnableOption "Helium Browser";
-    };
-
+  }: {
     imports = [inputs.helium-flake.nixosModules.default];
 
-    config = mkIf config.programs.browsing.helium.enable {
+    options.mods.apps.browsing.helium = {
+      enable = lib.mkEnableOption "Enable Helium Browser";
+    };
+
+    config = lib.mkIf config.mods.apps.browsing.helium.enable {
       programs.helium.enable = true;
     };
   };

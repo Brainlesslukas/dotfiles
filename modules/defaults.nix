@@ -23,6 +23,13 @@
         xdg.enable = lib.mkDefault true;
       };
 
+      services = {
+        gnome.enable = lib.mkDefault true;
+        power-profiles.enable = lib.mkDefault true;
+        upower.enable = lib.mkDefault true;
+        rgb.enable = lib.mkDefault true;
+      };
+
       security = {
         encryption.enable = lib.mkDefault true;
         vpn.enable = lib.mkDefault true;

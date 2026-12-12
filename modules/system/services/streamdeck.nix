@@ -1,9 +1,5 @@
 {
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.coreServicesStreamdeck = {
+  flake.modules.nixos.default = {
     config,
     pkgs,
     lib,

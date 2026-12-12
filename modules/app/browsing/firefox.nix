@@ -1,17 +1,15 @@
-{self, ...}: {
-  flake.nixosModules.modulesAppBrowsingFirefox = {
+{
+  flake.modules.nixos.default = {
     pkgs,
     lib,
     config,
     ...
-  }: let
-    inherit (lib) mkEnableOption mkIf;
-  in {
-    options.programs.browsing.firefox = {
-      enable = mkEnableOption "Firefox Browser";
+  }: {
+    options.mods.apps.browsing.firefox = {
+      enable = lib.mkEnableOption "Enable Firefox Browser";
     };
 
-    config = mkIf config.programs.browsing.firefox.enable {
+    config = lib.mkIf config.mods.apps.browsing.firefox.enable {
       environment.systemPackages = with pkgs; [
         firefox
       ];

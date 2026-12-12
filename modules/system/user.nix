@@ -1,5 +1,5 @@
-{self, ...}: {
-  flake.nixosModules.coreUser = {lib, ...}: {
+{
+  flake.modules.nixos.default = {lib, ...}: {
     options.userOptions = {
       hostName = lib.mkOption {
         type = lib.types.str;

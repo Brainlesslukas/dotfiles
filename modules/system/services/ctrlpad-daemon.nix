@@ -1,9 +1,5 @@
-{
-  self,
-  inputs,
-  ...
-}: {
-  flake.nixosModules.coreServicesCtrlpadDaemon = {
+{inputs, ...}: {
+  flake.modules.nixos.default = {
     lib,
     config,
     pkgs,

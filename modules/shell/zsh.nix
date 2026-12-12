@@ -3,7 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosModules.modulesShellZsh = {
+  flake.modules.nixos.default = {
     config,
     lib,
     pkgs,
@@ -60,7 +60,7 @@
             eval "$(zoxide init --cmd cd zsh)"
             source <(fzf --zsh) 
           ''
-          + lib.optionalString config.programs.development.enable ''
+          + lib.optionalString config.mods.apps.development.enable ''
             eval "$(devenv hook zsh)"
           '';
       };
