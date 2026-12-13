@@ -14,5 +14,6 @@ in {
   flake.nixosConfigurations = {
     Desktop = mkHost "Desktop";
     Laptop = mkHost "Laptop";
+    Laptop = mkHost "Server";
   };
 }
