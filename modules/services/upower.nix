@@ -10,7 +10,7 @@
       enable = lib.mkEnableOption "upower";
     };
 
-    config = mkIf config.mods.services.upower.enable {
+    config = lib.mkIf config.mods.services.upower.enable {
       services.upower.enable = true;
     };
   };

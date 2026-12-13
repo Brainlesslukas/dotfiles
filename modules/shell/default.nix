@@ -31,6 +31,15 @@
           };
         };
       };
+
+      programs.ssh = {
+        extraConfig = ''
+          Host server-dev
+          Hostname 127.0.0.1
+          Port 22
+          User user
+        '';
+      };
     };
   };
 }

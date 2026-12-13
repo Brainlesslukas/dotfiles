@@ -1,5 +1,9 @@
 {
-  flake.modules.nixos.default = {config, ...}: let
+  flake.modules.nixos.default = {
+    config,
+    lib,
+    ...
+  }: let
     inherit (config.userOptions) userName;
   in {
     options.mods.services.ssh = {

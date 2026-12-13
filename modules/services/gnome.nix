@@ -1,16 +1,14 @@
 {
   flake.modules.nixos.default = {
-    lib,
     config,
+    lib,
     ...
-  }: let
-    inherit (lib) mkEnableOption mkIf;
-  in {
+  }: {
     options.mods.services.gnome = {
-      enable = mkEnableOption "gnome service";
+      enable = lib.mkEnableOption "gnome keyring";
     };
 
-    config = mkIf config.mods.services.gnome.enable {
+    config = lib.mkIf config.mods.services.gnome.enable {
       services.gnome.gnome-keyring = {
         enable = true;
       };

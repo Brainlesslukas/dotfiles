@@ -14,9 +14,8 @@
 
     config = mkIf config.mods.apps.emulators.enable {
       virtualisation.docker.enable = true;
-      environment.systemPackages = [
-        pkgs.virtualbox
-      ];
+      virtualisation.virtualbox.host.enable = true;
+      users.extraGroups.vboxusers.members = [userName];
       users.users.${userName}.extraGroups = ["docker"];
     };
   };
