@@ -9,5 +9,6 @@
     clock = "tty-clock -c -C 4 -D -B";
     cat = "bat";
     ls = "eza --icons=always";
+    start-server-dev = ''VBoxManage startvm "server" --type headless'';
   };
 }
