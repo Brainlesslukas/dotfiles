@@ -31,6 +31,10 @@
         vpn.enable = true;
         encryption.enable = true;
       };
+      services = {
+        rgb.enable = false;
+        ssh.enable = false;
+      };
       desktop = {
         flameshot.enable = true;
         hypr.enable = true;

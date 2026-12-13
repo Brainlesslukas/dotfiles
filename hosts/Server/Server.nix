@@ -27,6 +27,13 @@
         productivity.enable = false;
         terminal.enable = false;
       };
+      services = {
+        gnome.enable = false;
+        power-profiles.enable = false;
+        upower.enable = false;
+        rgb.enable = false;
+        ssh.enable = false;
+      };
       security = {
         vpn.enable = false;
         encryption.enable = false;
