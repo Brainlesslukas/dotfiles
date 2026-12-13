@@ -33,10 +33,12 @@
       };
 
       programs.ssh = {
+        enable = true;
         extraConfig = ''
           Host server-dev
+          SetEnv TERM=xterm-256color
           Hostname 127.0.0.1
-          Port 22
+          Port 2222
           User user
         '';
       };
