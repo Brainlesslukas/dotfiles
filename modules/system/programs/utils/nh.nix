@@ -10,5 +10,6 @@
       enable = true;
       flake = "/home/${userName}/dotfiles";
     };
+    environment.systemPackages = [pkgs.dix]; #needed for remote deploy
   };
 }
