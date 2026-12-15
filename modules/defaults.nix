@@ -34,6 +34,7 @@
       security = {
         encryption.enable = lib.mkDefault true;
         vpn.enable = lib.mkDefault true;
+        sops.enable = lib.mkDefault true;
       };
     };
   };

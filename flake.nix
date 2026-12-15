@@ -17,6 +17,10 @@
     ctrlpad-daemon = {
       url = "github:ctrlpad/daemon";
     };
+    sops-nix = {
+      url = "github:Mic92/sops-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     vice.url = "github:eklonofficial/Vice";
     handy = {
       url = "github:cjpais/Handy";

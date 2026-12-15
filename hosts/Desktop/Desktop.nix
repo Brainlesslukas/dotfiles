@@ -41,6 +41,7 @@
       security = {
         vpn.enable = true;
         encryption.enable = true;
+        sops.enable = true;
       };
       desktop = {
         flameshot.enable = true;
