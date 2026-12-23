@@ -17,6 +17,7 @@
       eza
       gcc
       wtype
+      wl-clipboard
       alejandra
     ];
 

@@ -198,8 +198,8 @@
               }
               {
                 _args = [
-                  (lib.generators.mkLuaInline ''mainMod .. " + G"'')
-                  (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("handy --toggle-transcription --start-hidden")'')
+                  (lib.generators.mkLuaInline ''mainMod .. " + J"'')
+                  (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("handy --toggle-transcription")'')
                 ];
               }
               {
