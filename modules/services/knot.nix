@@ -1,10 +1,10 @@
-{
+{inputs, ...}: {
   flake.modules.nixos.default = {
     config,
     lib,
     ...
   }: {
-    imports = [tangled.nixosModules.knot-rs];
+    imports = [inputs.tangled.nixosModules.knot-rs];
 
     options.mods.services.knot = {
       enable = lib.mkEnableOption "knot repository";
