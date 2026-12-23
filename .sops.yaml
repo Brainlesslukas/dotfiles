@@ -1,9 +1,11 @@
 keys:
   - &me age12zffmjwvvwvwfej3g4v8r6dzxkwp7au2gan6d00e0272zj23ev8sj3z93x  
   - &Desktop age193xkgg87g8rxzp7cj750254ga8vmevun5wz8g967t648h0sdwufqdm346v
+  - &Server age1vaf5ys25y90pk6af746ut8hez9unw64eyj5sd1jlzmvhkng7wfcq3pm3qf 
 creation_rules:
   - path_regex: secrets/[^/]+\.(yaml|json|env|ini)$
     key_groups:
       - age:
         - *me
         - *Desktop
+        - *Server
