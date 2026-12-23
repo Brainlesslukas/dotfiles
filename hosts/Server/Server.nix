@@ -32,7 +32,7 @@
         power-profiles.enable = false;
         upower.enable = false;
         rgb.enable = false;
-        ssh.enable = false;
+        ssh.enable = true;
       };
       security = {
         vpn.enable = false;
