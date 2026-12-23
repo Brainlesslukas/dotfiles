@@ -14,6 +14,7 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    tangled.url = "git+https://tangled.org/tangled.org/core";
     ctrlpad-daemon = {
       url = "github:ctrlpad/daemon";
     };
