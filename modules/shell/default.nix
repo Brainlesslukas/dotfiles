@@ -38,8 +38,8 @@
         extraConfig = ''
           Host server-dev
           SetEnv TERM=xterm-256color
-          Hostname 127.0.0.1
-          Port 2222
+          Hostname 192.168.178.196 
+          Port 22
           User user
         '';
       };
