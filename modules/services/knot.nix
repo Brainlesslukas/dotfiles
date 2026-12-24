@@ -16,6 +16,7 @@
         environmentFile = "/etc/knot/knot.env";
         settings = {
           server = {
+            listen_addr = "0.0.0.0:5555";
             hostname = "knot.brainlesslukas.com";
             admins = ["did:plc:omewntmdngc5idwit36ef3xu"];
           };
