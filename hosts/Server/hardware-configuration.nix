@@ -17,24 +17,24 @@ _: {
     boot.extraModulePackages = [];
 
     fileSystems."/" = {
-      device = "/dev/disk/by-uuid/6ebcb959-6421-4c4e-a4f7-0cb0f9fbba54";
+      device = "/dev/disk/by-uuid/ebcb8874-c7e3-446a-abbd-4b36983cb531";
       fsType = "btrfs";
-    };
-
-    fileSystems."/nix" = {
-      device = "/dev/disk/by-uuid/6ebcb959-6421-4c4e-a4f7-0cb0f9fbba54";
-      fsType = "btrfs";
-      options = ["subvol=nix"];
     };
 
     fileSystems."/home" = {
-      device = "/dev/disk/by-uuid/6ebcb959-6421-4c4e-a4f7-0cb0f9fbba54";
+      device = "/dev/disk/by-uuid/ebcb8874-c7e3-446a-abbd-4b36983cb531";
       fsType = "btrfs";
       options = ["subvol=home"];
     };
 
+    fileSystems."/nix" = {
+      device = "/dev/disk/by-uuid/ebcb8874-c7e3-446a-abbd-4b36983cb531";
+      fsType = "btrfs";
+      options = ["subvol=nix"];
+    };
+
     fileSystems."/boot" = {
-      device = "/dev/disk/by-uuid/B446-434B";
+      device = "/dev/disk/by-uuid/3991-A539";
       fsType = "vfat";
       options = ["fmask=0077" "dmask=0077"];
     };
