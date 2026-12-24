@@ -1,0 +1,21 @@
+{
+  flake.modules.nixos.default = {
+    config,
+    lib,
+    ...
+  }: {
+    options.mods.server.immich = {
+      enable = lib.mkEnableOption "Immich";
+    };
+
+    config = lib.mkIf config.mods.server.immich.enable {
+      services.immich = {
+        enable = true;
+        port = 2000;
+        host = "0.0.0.0";
+        openFirewall = true;
+        # mediaLocation = ""; but mby https://docs.immich.app/guides/external-library/ ???
+      };
+    };
+  };
+}

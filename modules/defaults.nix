@@ -29,7 +29,11 @@
         upower.enable = lib.mkDefault true;
         rgb.enable = lib.mkDefault true;
         ssh.enable = lib.mkDefault true;
+      };
+
+      server = {
         knot.enable = lib.mkDefault false;
+        immich.enable = lib.mkDefault false;
       };
 
       security = {

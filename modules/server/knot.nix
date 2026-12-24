@@ -6,17 +6,16 @@
   }: {
     imports = [inputs.tangled.nixosModules.knot-rs];
 
-    options.mods.services.knot = {
+    options.mods.server.knot = {
       enable = lib.mkEnableOption "knot repository";
     };
 
-    config = lib.mkIf config.mods.services.knot.enable {
+    config = lib.mkIf config.mods.server.knot.enable {
       services.tangled.knot-rs = {
         enable = true;
         environmentFile = "/etc/knot/knot.env";
         settings = {
           server = {
-            listen_addr = "0.0.0.0:5555";
             hostname = "knot.brainlesslukas.com";
             admins = ["did:plc:omewntmdngc5idwit36ef3xu"];
           };

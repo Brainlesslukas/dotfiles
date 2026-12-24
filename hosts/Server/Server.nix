@@ -33,11 +33,14 @@
         upower.enable = false;
         rgb.enable = false;
         ssh.enable = true;
-        knot.enable = true;
       };
       security = {
         vpn.enable = false;
         encryption.enable = false;
+      };
+      server = {
+        knot.enable = true;
+        immich.enable = true;
       };
       desktop = {
         flameshot.enable = false;
