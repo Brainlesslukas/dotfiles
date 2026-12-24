@@ -2,6 +2,7 @@
   flake.modules.nixos.default = {
     config,
     lib,
+    pkgs,
     ...
   }: let
     inherit (config.userOptions) userName;
