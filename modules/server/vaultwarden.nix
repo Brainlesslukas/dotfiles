@@ -17,14 +17,15 @@
     };
 
     config = lib.mkIf config.mods.server.vaultwarden.enable {
-      sops.secrets."vaultwarden" = {
-        sopsFile = ../../../../secrets/vaultwarden.yaml;
+      sops.secrets."vaultwarden/admin_token" = {
+        sopsFile = ../../secrets/vaultwarden.yaml;
       };
 
       sops.templates."vaultwarden.env" = {
         content = ''
           ADMIN_TOKEN=${config.sops.placeholder."vaultwarden/admin_token"}
         '';
+        owner = userName;
       };
 
       services.vaultwarden = {
@@ -32,14 +33,15 @@
         dbBackend = "postgresql";
         configurePostgres = true;
         domain = "192.168.178.196";
-        environmentFile = config.sops.secrets."vaultwarden".path;
+        environmentFile = config.sops.secrets."vaultwarden.env".path;
         config = {
           SIGNUPS_ALLOWED = false;
           ROCKET_ADDRESS = "0.0.0.0";
           ROCKET_PORT = 8000;
-          ROCKET_LOG = "critical";
+          ROCKET_LOG = "normal";
         };
       };
+      networking.firewall.allowedTCPPorts = [8000];
     };
   };
 }

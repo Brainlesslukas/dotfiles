@@ -41,6 +41,7 @@
       server = {
         knot.enable = true;
         immich.enable = true;
+        vaultwarden.enable = true;
       };
       desktop = {
         flameshot.enable = false;

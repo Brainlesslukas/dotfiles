@@ -22,7 +22,7 @@
       loader = {
         limine = {
           enable = true;
-          secureBoot.enable = true;
+          secureBoot.enable = false;
           resolution = resolution;
           biosDevice = "nodev";
           maxGenerations = 5;

@@ -34,6 +34,7 @@
       server = {
         knot.enable = lib.mkDefault false;
         immich.enable = lib.mkDefault false;
+        vaultwarden.enable = lib.mkDefault false;
       };
 
       security = {
