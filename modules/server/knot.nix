@@ -4,16 +4,29 @@
     lib,
     ...
   }: {
-    imports = [inputs.tangled.nixosModules.knot-rs];
+    imports = [
+      inputs.tangled.nixosModules.knot-rs
+      inputs.sops-nix.nixosModules.sops
+    ];
 
     options.mods.server.knot = {
       enable = lib.mkEnableOption "knot repository";
     };
 
     config = lib.mkIf config.mods.server.knot.enable {
+      sops.secrets."knot/knot_master_key" = {
+        sopsFile = ../../secrets/knot.yaml;
+      };
+
+      sops.templates."knot.env" = {
+        content = ''
+          KNOT_MASTER_KEY=${config.sops.placeholder."knot/knot_master_key"}
+        '';
+      };
+
       services.tangled.knot-rs = {
         enable = true;
-        environmentFile = "/etc/knot/knot.env";
+        environmentFile = config.sops.templates."knot.env".path;
         settings = {
           server = {
             listen_addr = "0.0.0.0:5555";

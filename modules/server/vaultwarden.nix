@@ -4,9 +4,7 @@
     lib,
     pkgs,
     ...
-  }: let
-    inherit (config.userOptions) userName;
-  in {
+  }: {
     imports = [
       inputs.sops-nix.nixosModules.sops
     ];
