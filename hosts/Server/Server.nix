@@ -43,6 +43,7 @@
         immich.enable = true;
         vaultwarden.enable = true;
         minecraft.enable = true;
+        opencloud.enable = true;
       };
       desktop = {
         flameshot.enable = false;

@@ -36,6 +36,7 @@
         immich.enable = lib.mkDefault false;
         vaultwarden.enable = lib.mkDefault false;
         minecraft.enable = lib.mkDefault false;
+        opencloud.enable = lib.mkDefault false;
       };
 
       security = {
