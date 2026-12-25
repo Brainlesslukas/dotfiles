@@ -25,15 +25,15 @@
         content = ''
           ADMIN_TOKEN=${config.sops.placeholder."vaultwarden/admin_token"}
         '';
-        owner = userName;
       };
 
       services.vaultwarden = {
+        enable = true;
         package = pkgs.vaultwarden-postgresql;
         dbBackend = "postgresql";
         configurePostgres = true;
         domain = "192.168.178.196";
-        environmentFile = config.sops.secrets."vaultwarden.env".path;
+        environmentFile = config.sops.templates."vaultwarden.env".path;
         config = {
           SIGNUPS_ALLOWED = false;
           ROCKET_ADDRESS = "0.0.0.0";
