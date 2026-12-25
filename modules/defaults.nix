@@ -35,6 +35,7 @@
         knot.enable = lib.mkDefault false;
         immich.enable = lib.mkDefault false;
         vaultwarden.enable = lib.mkDefault false;
+        minecraft.enable = lib.mkDefault false;
       };
 
       security = {

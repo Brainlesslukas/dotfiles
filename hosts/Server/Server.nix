@@ -42,6 +42,7 @@
         knot.enable = true;
         immich.enable = true;
         vaultwarden.enable = true;
+        minecraft.enable = true;
       };
       desktop = {
         flameshot.enable = false;
