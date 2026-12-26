@@ -44,6 +44,7 @@
         vaultwarden.enable = true;
         minecraft.enable = true;
         opencloud.enable = true;
+        ddns.enable = true;
       };
       desktop = {
         flameshot.enable = false;
