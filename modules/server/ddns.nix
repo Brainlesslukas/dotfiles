@@ -15,6 +15,7 @@
       sops.secrets."ddns/config_json" = {
         sopsFile = ../../secrets/ddns.yaml;
         mode = "0400";
+        restartUnits = ["ddns-updater.service"];
       };
 
       services.ddns-updater = {
