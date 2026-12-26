@@ -45,6 +45,7 @@
         minecraft.enable = true;
         opencloud.enable = true;
         ddns.enable = true;
+        adguard.enable = true;
       };
       desktop = {
         flameshot.enable = false;
