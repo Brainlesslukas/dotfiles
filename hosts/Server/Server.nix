@@ -46,6 +46,7 @@
         opencloud.enable = true;
         ddns.enable = true;
         adguard.enable = true;
+        authentik.enable = true;
       };
       desktop = {
         flameshot.enable = false;

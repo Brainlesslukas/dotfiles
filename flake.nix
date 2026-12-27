@@ -15,6 +15,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     tangled.url = "git+https://tangled.org/tangled.org/core";
+    authentik-nix.url = "github:nix-community/authentik-nix";
     ctrlpad-daemon = {
       url = "github:ctrlpad/daemon";
     };

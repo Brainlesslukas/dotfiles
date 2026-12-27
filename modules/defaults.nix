@@ -39,6 +39,7 @@
         opencloud.enable = lib.mkDefault false;
         ddns.enable = lib.mkDefault false;
         adguard.enable = lib.mkDefault false;
+        authentik.enable = lib.mkDefault false;
       };
 
       security = {
