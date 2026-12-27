@@ -3,7 +3,9 @@
     config,
     lib,
     ...
-  }: {
+  }: let
+    inherit (config.userOptions) userName;
+  in {
     options.mods.server.immich = {
       enable = lib.mkEnableOption "Immich";
     };
@@ -14,7 +16,7 @@
         port = 2000;
         host = "0.0.0.0";
         openFirewall = true;
-        # mediaLocation = ""; but mby https://docs.immich.app/guides/external-library/ ???
+        mediaLocation = "/mnt/storage/immich"; # save images directly on NAS
       };
     };
   };
