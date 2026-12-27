@@ -47,6 +47,8 @@
         ddns.enable = true;
         adguard.enable = true;
         authentik.enable = true;
+        storage.enable = true;
+        web.portfolio = true;
       };
       desktop = {
         flameshot.enable = false;

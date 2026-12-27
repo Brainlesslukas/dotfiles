@@ -40,6 +40,8 @@
         ddns.enable = lib.mkDefault false;
         adguard.enable = lib.mkDefault false;
         authentik.enable = lib.mkDefault false;
+        storage.enable = lib.mkDefault false;
+        web.portfolio = lib.mkDefault false;
       };
 
       security = {
