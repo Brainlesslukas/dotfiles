@@ -48,7 +48,7 @@
         adguard.enable = true;
         authentik.enable = true;
         storage.enable = true;
-        web.portfolio = true;
+        web.portfolio.enable = true;
       };
       desktop = {
         flameshot.enable = false;

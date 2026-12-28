@@ -15,7 +15,14 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     tangled.url = "git+https://tangled.org/tangled.org/core";
-    authentik-nix.url = "github:nix-community/authentik-nix";
+    authentik-nix = {
+      url = "github:nix-community/authentik-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    arion = {
+      url = "github:hercules-ci/arion";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     ctrlpad-daemon = {
       url = "github:ctrlpad/daemon";
     };
