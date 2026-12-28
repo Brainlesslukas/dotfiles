@@ -17,9 +17,14 @@
 
       services.caddy = {
         enable = true;
-        virtualHosts."https://haible.net".extraConfig = ''
-          reverse_proxy 127.0.0.1:9000
-        '';
+        virtualHosts = {
+          "https://haible.net".extraConfig = ''
+            reverse_proxy 127.0.0.1:9000
+          '';
+          "http://haible.net".extraConfig = ''
+            redir https://{host}{uri} permanent
+          '';
+        };
       };
     };
   };
