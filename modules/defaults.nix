@@ -41,6 +41,7 @@
         adguard.enable = lib.mkDefault false;
         authentik.enable = lib.mkDefault false;
         storage.enable = lib.mkDefault false;
+        proxy.enable = lib.mkDefault false;
         web.portfolio.enable = lib.mkDefault false;
       };
 

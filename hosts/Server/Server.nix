@@ -48,6 +48,7 @@
         adguard.enable = true;
         authentik.enable = true;
         storage.enable = true;
+        proxy.enable = true;
         web.portfolio.enable = true;
       };
       desktop = {
