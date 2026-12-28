@@ -17,8 +17,8 @@
 
       services.caddy = {
         enable = true;
-        virtualHosts."http://test.example.org".extraConfig = ''
-          reverse_proxy http://192.168.178.196:5000
+        virtualHosts."https://haible.net".extraConfig = ''
+          reverse_proxy 127.0.0.1:9000
         '';
       };
     };

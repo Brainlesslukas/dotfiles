@@ -42,7 +42,7 @@
               --poll-interval 15s
           '';
           ExecStop = "/run/wrappers/bin/fusermount3 -u ${mountDir}";
-          Restart = "always";
+          Restart = "on-failure";
           RestartSec = 5;
         };
         Install.WantedBy = ["default.target"];

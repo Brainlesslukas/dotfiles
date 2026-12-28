@@ -36,7 +36,7 @@
         immich.enable = lib.mkDefault false;
         vaultwarden.enable = lib.mkDefault false;
         minecraft.enable = lib.mkDefault false;
-        opencloud.enable = lib.mkDefault false;
+        nextcloud.enable = lib.mkDefault false;
         ddns.enable = lib.mkDefault false;
         adguard.enable = lib.mkDefault false;
         authentik.enable = lib.mkDefault false;

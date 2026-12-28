@@ -43,7 +43,7 @@
         immich.enable = true;
         vaultwarden.enable = true;
         minecraft.enable = true;
-        opencloud.enable = true;
+        nextcloud.enable = true;
         ddns.enable = true;
         adguard.enable = true;
         authentik.enable = true;
