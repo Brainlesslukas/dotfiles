@@ -21,9 +21,11 @@
         options = [
           "nfsvers=3"
           "noatime"
+          "nofail"
           "x-systemd.automount"
           "x-systemd.idle-timeout=0"
-          "x-systemd.device-timeout=10s"
+          "retrans=5"
+          "retry=5"
         ];
       };
     };

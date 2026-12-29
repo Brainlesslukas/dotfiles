@@ -48,6 +48,7 @@
       systemd.tmpfiles.rules = [
         "d /mnt/nas/cloud 0750 nextcloud nextcloud -"
         "d /mnt/nas/cloud/data 0750 nextcloud nextcloud -"
+        "d /mnt/nas/cloud/data/config 0750 nextcloud nextcloud -"
       ];
 
       services.nginx.virtualHosts."${config.services.nextcloud.hostName}".listen = [

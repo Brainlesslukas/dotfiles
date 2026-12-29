@@ -16,7 +16,7 @@
         port = 2000;
         host = "0.0.0.0";
         openFirewall = true;
-        mediaLocation = "/mnt/storage/immich"; # save images directly on NAS
+        mediaLocation = "/mnt/nas/immich"; # save images directly on NAS
       };
     };
   };

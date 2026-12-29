@@ -24,6 +24,17 @@
           "http://haible.net".extraConfig = ''
             redir https://{host}{uri} permanent
           '';
+
+          "https://knot.brainlesslukas.com".extraConfig = ''
+            reverse_proxy 127.0.0.1:5555
+          '';
+          "http://knot.brainlesslukas.com".extraConfig = ''
+            redir https://{host}{uri} permanent
+          '';
+
+          "https://grafana.brainlesslukas.com".extraConfig = ''
+            reverse_proxy 127.0.0.1:6000
+          '';
         };
       };
     };

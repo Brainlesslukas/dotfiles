@@ -49,6 +49,8 @@
         authentik.enable = true;
         storage.enable = true;
         proxy.enable = true;
+        grafana.enable = true;
+        prometheus.enable = true;
         web.portfolio.enable = true;
       };
       desktop = {
