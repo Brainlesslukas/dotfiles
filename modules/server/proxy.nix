@@ -38,6 +38,13 @@
           "http://grafana.brainlesslukas.com".extraConfig = ''
             redir https://{host}{uri} permanent
           '';
+
+          "https://im.brainlesslukas.com".extraConfig = ''
+            reverse_proxy 127.0.0.1:2000
+          '';
+          "http://im.brainlesslukas.com".extraConfig = ''
+            redir https://{host}{uri} permanent
+          '';
         };
       };
     };
