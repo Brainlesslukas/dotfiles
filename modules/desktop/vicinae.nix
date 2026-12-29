@@ -28,6 +28,22 @@
             nix
           ];
         };
+
+        xdg.configFile."vicinae/settings.json".force = true;
+
+        xdg.dataFile = {
+          "vicinae/scripts/steam/counter-strike-2.sh" = {
+            executable = true;
+            text = ''
+                          #!/usr/bin/env bash
+                          # @vicinae.schemaVersion 1
+                          # @vicinae.title Counter Strike 2 
+                          # @vicinae.mode silent
+                          # @vicinae.keywords ["steam", "game", "cs"]
+              ${pkgs.xdg-utils}/bin/xdg-open "steam://rungameid/730"
+            '';
+          };
+        };
       };
     };
   };
