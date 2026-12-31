@@ -36,11 +36,12 @@
       programs.ssh = {
         enable = true;
         extraConfig = ''
-          Host server-dev
+          Host server
           SetEnv TERM=xterm-256color
-          Hostname 192.168.178.196 
-          Port 22
+          Hostname 192.168.178.174 
+          Port 2222 
           User user
+          IdentityFile ~/.ssh/server-nix
         '';
       };
     };
