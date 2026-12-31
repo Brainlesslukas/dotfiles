@@ -31,22 +31,6 @@
         ssh.enable = lib.mkDefault true;
       };
 
-      server = {
-        knot.enable = lib.mkDefault false;
-        immich.enable = lib.mkDefault false;
-        vaultwarden.enable = lib.mkDefault false;
-        minecraft.enable = lib.mkDefault false;
-        nextcloud.enable = lib.mkDefault false;
-        ddns.enable = lib.mkDefault false;
-        adguard.enable = lib.mkDefault false;
-        authentik.enable = lib.mkDefault false;
-        storage.enable = lib.mkDefault false;
-        proxy.enable = lib.mkDefault false;
-        grafana.enable = lib.mkDefault false;
-        prometheus.enable = lib.mkDefault false;
-        web.portfolio.enable = lib.mkDefault false;
-      };
-
       security = {
         encryption.enable = lib.mkDefault true;
         vpn.enable = lib.mkDefault true;
